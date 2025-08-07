@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Advanced Styling and JavaScript</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>🎯 Responsive Quiz & Joke App</h1>
+
+  <!-- Quiz Section -->
+  <div class="quiz-container">
+    <h2>📝 Quiz</h2>
+    <div class="question" id="question">What is the capital of India?</div>
+    <button onclick="checkAnswer('Delhi')">Delhi</button>
+    <button onclick="checkAnswer('Mumbai')">Mumbai</button>
+    <button onclick="checkAnswer('Kolkata')">Kolkata</button>
+    <div id="quiz-result"></div>
+  </div>
+
+  <!-- API Section -->
+  <div class="api-container">
+    <h2>🤣 Get a Random Joke</h2>
+    <button onclick="getJoke()">Fetch Joke</button>
+    <p id="joke"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
